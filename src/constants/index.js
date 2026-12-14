@@ -39,7 +39,7 @@ const experiences = [
   {
     title: "Software Engineer III",
     company_name: "JPMorgan Chase & Co. · Mumbai, India",
-    icon: mstr,
+    icon: backend,
     iconBg: "#ffffff",
     date: "Apr 2024 – Present",
     points: [
