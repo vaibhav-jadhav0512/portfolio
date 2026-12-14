@@ -1,4 +1,4 @@
-import { cdac, idrive, mstr, web, backend, creator, mobile, javascript, typescript, html, css, reactjs, redux, tailwind, git, docker, figma, threejs, mongodb, nodejs, carrent, jobit, tripguide } from "../assets";
+import { cdac, idrive, mstr, web, backend, creator, mobile, javascript, typescript, html, css, reactjs, redux, tailwind, git, docker, figma, threejs, mongodb, nodejs } from "../assets";
 
 export const navLinks = [
   { id: "about", title: "About" },
@@ -94,21 +94,18 @@ const projects = [
     name: "Kafka Event Resiliency",
     description: "Database-backed event park queue and dead-letter handling for an onboarding workflow, using leases, de-duplication, backoff retries and operational controls.",
     tags: [{ name: "Java", color: "blue-text-gradient" }, { name: "Kafka", color: "green-text-gradient" }, { name: "Oracle", color: "pink-text-gradient" }],
-    image: carrent,
     source_code_link: "https://github.com/vaibhav-jadhav0512"
   },
   {
     name: "AI Incident Triage Agent",
     description: "Evidence-backed incident analysis combining ticket history, service-desk records, Splunk logs, merged pull requests and SQL checks into an RCA comment.",
     tags: [{ name: "LLM Agents", color: "blue-text-gradient" }, { name: "MCP", color: "green-text-gradient" }, { name: "Splunk", color: "pink-text-gradient" }],
-    image: jobit,
     source_code_link: "https://github.com/vaibhav-jadhav0512"
   },
   {
     name: "Business Intelligence Dashboard",
     description: "Full-stack dashboard with Spring Boot, React/Vite, Kubernetes, OAuth2/OIDC, Kerberos-authenticated Oracle connectivity and precomputed snapshot caching.",
     tags: [{ name: "Spring Boot", color: "blue-text-gradient" }, { name: "React", color: "green-text-gradient" }, { name: "Kubernetes", color: "pink-text-gradient" }],
-    image: tripguide,
     source_code_link: "https://github.com/vaibhav-jadhav0512"
   }
 ];
