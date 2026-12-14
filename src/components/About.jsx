@@ -1,67 +1,36 @@
-import React from "react";
-import Tilt from "react-parallax-tilt";
 import { motion } from "framer-motion";
-
 import { styles } from "../style";
-import { services } from "../constants";
 import { SectionWrapper } from "../hoc";
 import { fadeIn, textVariant } from "../utils/motion";
 
-const ServiceCard = ({ index, title, icon }) => (
-  <Tilt className="xs:w-[250px] w-full">
-    <motion.div
-      variants={fadeIn("right", "spring", index * 0.5, 0.75)}
-      className="w-full green-pink-gradient p-[1px] rounded-[20px] shadow-card"
-    >
-      <div
-        options={{
-          max: 45,
-          scale: 1,
-          speed: 450,
-        }}
-        className="bg-tertiary rounded-[20px] py-5 px-12 min-h-[280px] flex justify-evenly items-center flex-col"
-      >
-        <img
-          src={icon}
-          alt="web-development"
-          className="w-16 h-16 object-contain"
-        />
+const focusAreas = [
+  { title: "Backend & distributed systems", detail: "Java, Spring Boot, Kafka, microservices and event-driven workflows." },
+  { title: "Platform engineering", detail: "Kubernetes, AWS, Terraform, CI/CD and production reliability." },
+  { title: "AI for developer productivity", detail: "LLM agents, MCP integrations, NL2SQL and evidence-backed incident triage." },
+];
 
-        <h3 className="text-white text-[20px] font-bold text-center">
-          {title}
-        </h3>
-      </div>
+const About = () => (
+  <>
+    <motion.div variants={textVariant()}>
+      <p className={styles.sectionSubText}>Introduction</p>
+      <h2 className={styles.sectionHeadText}>Engineering reliable systems.</h2>
     </motion.div>
-  </Tilt>
+    <motion.p variants={fadeIn("", "", 0.1, 1)} className="mt-5 text-secondary text-[16px] sm:text-[17px] max-w-4xl leading-[30px]">
+      Software engineer with 5.5+ years of experience building Java, Spring Boot and Kafka systems. I work on high-volume client-onboarding platforms, production root-cause analysis, event-driven resiliency, platform upgrades and AI-driven developer automation. I enjoy taking ambiguous operational problems, tracing them to their root cause and shipping practical, measurable improvements.
+    </motion.p>
+    <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-5">
+      {focusAreas.map((item, index) => (
+        <motion.div variants={fadeIn("up", "spring", index * 0.15, 0.65)} key={item.title} className="bg-tertiary border border-white/5 rounded-2xl p-6 hover:border-[#915eff]/60 transition">
+          <div className="text-[#915eff] text-sm font-semibold mb-4">0{index + 1}</div>
+          <h3 className="text-white text-xl font-bold">{item.title}</h3>
+          <p className="mt-3 text-secondary text-sm leading-6">{item.detail}</p>
+        </motion.div>
+      ))}
+    </div>
+    <div className="mt-10 flex flex-wrap gap-3">
+      {["Java 21","Spring Boot","Apache Kafka","Microservices","Kubernetes","AWS","Terraform","Python","React","LLM Agents","MCP"].map((tag) => <span key={tag} className="px-3 py-2 rounded-full text-xs sm:text-sm text-[#dfd9ff] bg-[#915eff]/10 border border-[#915eff]/20">{tag}</span>)}
+    </div>
+  </>
 );
-
-const About = () => {
-  return (
-    <>
-      <motion.div variants={textVariant()}>
-        <p className={styles.sectionSubText}>Introduction</p>
-        <h2 className={styles.sectionHeadText}>Overview.</h2>
-      </motion.div>
-
-      <motion.p
-        variants={fadeIn("", "", 0.1, 1)}
-        className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]"
-      >
-        I'm a skilled software developer with 2+ years of experience in Java,
-        Spring Boot MicroServices and expertise in frameworks like React,
-        Node.js, and Three.js. I'm a quick learner and collaborate closely with
-        clients to create efficient, scalable, and user-friendly solutions that
-        solve real-world problems. Let's work together to bring your ideas to
-        life!
-      </motion.p>
-
-      <div className="mt-20 flex flex-wrap gap-10">
-        {services.map((service, index) => (
-          <ServiceCard key={service.title} index={index} {...service} />
-        ))}
-      </div>
-    </>
-  );
-};
 
 export default SectionWrapper(About, "about");
