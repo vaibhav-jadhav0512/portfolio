@@ -19,7 +19,7 @@ const Hero = () => (
           I build resilient backend platforms, event-driven systems and AI-powered developer tools.
         </motion.p>
         <div className="mt-9 flex flex-wrap gap-4">
-          <a href="#work" className="bg-[#915eff] hover:bg-[#7b4de0] transition text-white font-semibold px-6 py-3 rounded-xl">Explore my work</a>
+          <a href="#projects" className="bg-[#915eff] hover:bg-[#7b4de0] transition text-white font-semibold px-6 py-3 rounded-xl">Explore my work</a>
           <a href="mailto:vaibhav.jadhav0596@gmail.com" className="border border-white/25 hover:border-[#915eff] transition text-white font-semibold px-6 py-3 rounded-xl">Get in touch</a>
           <a href="https://github.com/vaibhav-jadhav0512" target="_blank" rel="noreferrer" className="border border-white/25 hover:border-[#915eff] transition text-white font-semibold px-6 py-3 rounded-xl">GitHub ↗</a>
         </div>
