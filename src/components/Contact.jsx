@@ -13,7 +13,7 @@ const Contact = () => (
       <p className="text-secondary leading-7 max-w-2xl">Interested in backend engineering, platform reliability, distributed systems or practical AI developer tooling? Reach out through email or connect with me on LinkedIn and GitHub.</p>
       <div className="mt-7 flex flex-wrap gap-4">
         <a href="mailto:vaibhav.jadhav0596@gmail.com" className="bg-[#915eff] hover:bg-[#7b4de0] transition text-white font-semibold px-6 py-3 rounded-xl">vaibhav.jadhav0596@gmail.com</a>
-        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" className="border border-white/20 hover:border-[#915eff] text-white px-6 py-3 rounded-xl transition">LinkedIn ↗</a>
+        <a href="https://www.linkedin.com/in/vaibhavjadhav0512/" target="_blank" rel="noreferrer" className="border border-white/20 hover:border-[#915eff] text-white px-6 py-3 rounded-xl transition">LinkedIn ↗</a>
         <a href="https://github.com/vaibhav-jadhav0512" target="_blank" rel="noreferrer" className="border border-white/20 hover:border-[#915eff] text-white px-6 py-3 rounded-xl transition">GitHub ↗</a>
       </div>
       <p className="text-secondary text-xs mt-8">Mumbai, Maharashtra, India · +91 8888541887</p>
