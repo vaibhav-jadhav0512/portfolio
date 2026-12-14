@@ -70,6 +70,8 @@ const experiences = [
   }
 ];
 
+const testimonials = [];
+
 const projects = [
   {
     name: "Kafka Event Resiliency",
@@ -91,4 +93,4 @@ const projects = [
   }
 ];
 
-export { technologies, experiences, projects };
+export { technologies, experiences, projects, testimonials };
