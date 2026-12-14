@@ -1,4 +1,4 @@
-import { cdac, idrive, mstr, web, backend, creator, mobile, javascript, typescript, html, css, reactjs, redux, tailwind, git, docker, figma, threejs, mongodb, nodejs } from "../assets";
+import { cdac, idrive, mstr, backend } from "../assets";
 
 export const navLinks = [
   { id: "about", title: "About" },
@@ -8,32 +8,15 @@ export const navLinks = [
   { id: "contact", title: "Contact" },
 ];
 
-const services = [
-  { title: "Backend & distributed systems", icon: backend },
-  { title: "Platform & cloud engineering", icon: creator },
-  { title: "Full-stack product development", icon: web },
-  { title: "AI developer automation", icon: mobile },
-];
-
 const technologies = [
-  { name: "Java", icon: backend },
-  { name: "Python", icon: creator },
-  { name: "JavaScript", icon: javascript },
-  { name: "TypeScript", icon: typescript },
-  { name: "React", icon: reactjs },
-  { name: "Redux", icon: redux },
-  { name: "HTML", icon: html },
-  { name: "CSS", icon: css },
-  { name: "Spring Boot", icon: backend },
-  { name: "Kafka", icon: mobile },
-  { name: "Docker", icon: docker },
-  { name: "Git", icon: git },
-  { name: "Terraform", icon: threejs },
-  { name: "Kubernetes", icon: nodejs },
-  { name: "SQL", icon: mongodb },
-  { name: "Tailwind", icon: tailwind },
-  { name: "Figma", icon: figma },
-];
+  "Java", "Python", "TypeScript", "JavaScript", "SQL",
+  "Spring Boot", "Spring / Jakarta EE", "Microservices", "Hibernate / JPA",
+  "REST & SOAP", "Apache CXF", "jBPM", "Drools", "Apache Kafka",
+  "Oracle", "PostgreSQL", "MySQL", "Elasticsearch", "Liquibase",
+  "AWS", "Kubernetes", "Docker", "Terraform", "Jenkins", "Git", "Splunk",
+  "React", "Redux", "Vite", "JUnit 5", "Mockito", "Cypress", "JaCoCo",
+  "GitHub Copilot", "MCP", "LLM agent skills", "NL2SQL", "Machine Learning"
+].map((name) => ({ name }));
 
 const experiences = [
   {
@@ -87,8 +70,6 @@ const experiences = [
   }
 ];
 
-const testimonials = [];
-
 const projects = [
   {
     name: "Kafka Event Resiliency",
@@ -110,4 +91,4 @@ const projects = [
   }
 ];
 
-export { services, technologies, experiences, testimonials, projects };
+export { technologies, experiences, projects };
