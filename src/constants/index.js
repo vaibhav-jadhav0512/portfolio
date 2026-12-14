@@ -27,11 +27,11 @@ const experiences = [
     date: "Apr 2024 – Present",
     points: [
       "Designed and shipped a database-backed Kafka event park queue with a dead-letter queue, lease-based workers, de-duplication, backoff retries and a runtime kill switch; production go-live completed with zero retries or dead-letters.",
-      "Led root-cause analysis of a major incident category, identifying Kafka redelivery (~19 re-handlings after long polls exceeded the 10-minute limit) and a silent task-drop defect; recovered every affected request without data loss and delivered republish tooling.",
+      "Led root-cause analysis of the platform's largest incident category (about half of support tickets): proved Kafka redelivery (~19 re-handlings after 70-minute polls broke the 10-minute limit) and a silent task-drop defect; recovered every affected request with no data loss and shipped republish tooling.",
       "Built a full-stack business-intelligence dashboard using Spring Boot, React/Vite and Kubernetes, with OAuth2/OIDC SSO, Kerberos-authenticated Oracle access and snapshot caching; achieved 99.5% unit-test coverage plus Cypress component tests.",
-      "Improved event-pipeline responsiveness with millisecond Kafka acknowledgements and event-driven workers; built p50/p99 SQL latency reporting and diagnosed fixed-delay and log-replay contributors to latency.",
-      "Built an NL2SQL chatbot and three AI-agent plugins for an internal AI marketplace, including evidence-backed incident triage, AI code-review sweeps across 22 repositories and sprint tagging from merged PRs.",
-      "Automated release operations across 25+ repositories: release-aware merge watcher, branch cuts, version-bump PRs and dependency-ordered QA deployments."
+      "Improved event-pipeline responsiveness with millisecond Kafka acknowledgements and event-driven workers (3–4 seconds added per event); traced ~90% of submit latency to a fixed 63-second sleep, built SQL p50/p99 reporting and diagnosed log-pipeline overflow replaying events up to 46x.",
+      "Built an NL2SQL chatbot and three AI-agent plugins for the firm's internal AI marketplace (two published), including evidence-backed incident triage, AI code-review sweeps across 22 repositories and sprint tagging from merged PRs.",
+      "Automated release operations across 25+ repositories: a post-deploy merge watcher with ~80% fewer false positives after release-aware filtering, plus branch cuts, version-bump PRs and dependency-ordered QA deployments."
     ]
   },
   {
