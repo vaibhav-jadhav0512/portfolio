@@ -1,268 +1,116 @@
-import {
-  mobile,
-  backend,
-  creator,
-  web,
-  javascript,
-  typescript,
-  html,
-  css,
-  reactjs,
-  redux,
-  tailwind,
-  nodejs,
-  mongodb,
-  git,
-  figma,
-  docker,
-  meta,
-  starbucks,
-  cdac,
-  mstr,
-  idrive,
-  tesla,
-  shopify,
-  carrent,
-  jobit,
-  tripguide,
-  threejs,
-} from "../assets";
+import { cdac, idrive, mstr, web, backend, creator, mobile, javascript, typescript, html, css, reactjs, redux, tailwind, git, docker, figma, threejs, mongodb, nodejs, carrent, jobit, tripguide } from "../assets";
 
 export const navLinks = [
-  {
-    id: "about",
-    title: "About",
-  },
-  {
-    id: "work",
-    title: "Work",
-  },
-  {
-    id: "contact",
-    title: "Contact",
-  },
+  { id: "about", title: "About" },
+  { id: "work", title: "Experience" },
+  { id: "stack", title: "Stack" },
+  { id: "projects", title: "Projects" },
+  { id: "contact", title: "Contact" },
 ];
 
 const services = [
-  {
-    title: "Web Developer",
-    icon: web,
-  },
-  {
-    title: "Microstrategy SDK Consultant",
-    icon: mobile,
-  },
-  {
-    title: "Backend Developer",
-    icon: backend,
-  },
-  {
-    title: "Amazon Web Services",
-    icon: creator,
-  },
+  { title: "Backend & distributed systems", icon: backend },
+  { title: "Platform & cloud engineering", icon: creator },
+  { title: "Full-stack product development", icon: web },
+  { title: "AI developer automation", icon: mobile },
 ];
 
 const technologies = [
-  {
-    name: "HTML 5",
-    icon: html,
-  },
-  {
-    name: "CSS 3",
-    icon: css,
-  },
-  {
-    name: "JavaScript",
-    icon: javascript,
-  },
-  {
-    name: "TypeScript",
-    icon: typescript,
-  },
-  {
-    name: "React JS",
-    icon: reactjs,
-  },
-  {
-    name: "Redux Toolkit",
-    icon: redux,
-  },
-  {
-    name: "Tailwind CSS",
-    icon: tailwind,
-  },
-  {
-    name: "Node JS",
-    icon: nodejs,
-  },
-  {
-    name: "MongoDB",
-    icon: mongodb,
-  },
-  {
-    name: "Three JS",
-    icon: threejs,
-  },
-  {
-    name: "git",
-    icon: git,
-  },
-  {
-    name: "figma",
-    icon: figma,
-  },
-  {
-    name: "docker",
-    icon: docker,
-  },
+  { name: "Java", icon: backend },
+  { name: "Python", icon: creator },
+  { name: "JavaScript", icon: javascript },
+  { name: "TypeScript", icon: typescript },
+  { name: "React", icon: reactjs },
+  { name: "Redux", icon: redux },
+  { name: "HTML", icon: html },
+  { name: "CSS", icon: css },
+  { name: "Spring Boot", icon: backend },
+  { name: "Kafka", icon: mobile },
+  { name: "Docker", icon: docker },
+  { name: "Git", icon: git },
+  { name: "Terraform", icon: threejs },
+  { name: "Kubernetes", icon: nodejs },
+  { name: "SQL", icon: mongodb },
+  { name: "Tailwind", icon: tailwind },
+  { name: "Figma", icon: figma },
 ];
 
 const experiences = [
   {
-    title: "Project Engineer",
-    company_name: "CDAC  📍 Mumbai",
-    icon: cdac,
-    iconBg: "#383E56",
-    date: "May 2021 - August 2022",
+    title: "Software Engineer III",
+    company_name: "JPMorgan Chase & Co. · Mumbai, India",
+    icon: mstr,
+    iconBg: "#ffffff",
+    date: "Apr 2024 – Present",
     points: [
-      "Developing and maintaining web applications using React.js and Spring Boot Microservices.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
-  },
-  {
-    title: "Programmer Analyst",
-    company_name: "IDrive  📍 Bangalore",
-    icon: idrive,
-    iconBg: "#E6DEDD",
-    date: "August 2022 - March 2023",
-    points: [
-      "Developing and migrating Idrive product from Spring MVC to Spring Boot Microservices and React JS",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
+      "Designed and shipped a database-backed Kafka event park queue with a dead-letter queue, lease-based workers, de-duplication, backoff retries and a runtime kill switch; production go-live completed with zero retries or dead-letters.",
+      "Led root-cause analysis of a major incident category, identifying Kafka redelivery (~19 re-handlings after long polls exceeded the 10-minute limit) and a silent task-drop defect; recovered every affected request without data loss and delivered republish tooling.",
+      "Built a full-stack business-intelligence dashboard using Spring Boot, React/Vite and Kubernetes, with OAuth2/OIDC SSO, Kerberos-authenticated Oracle access and snapshot caching; achieved 99.5% unit-test coverage plus Cypress component tests.",
+      "Improved event-pipeline responsiveness with millisecond Kafka acknowledgements and event-driven workers; built p50/p99 SQL latency reporting and diagnosed fixed-delay and log-replay contributors to latency.",
+      "Built an NL2SQL chatbot and three AI-agent plugins for an internal AI marketplace, including evidence-backed incident triage, AI code-review sweeps across 22 repositories and sprint tagging from merged PRs.",
+      "Automated release operations across 25+ repositories: release-aware merge watcher, branch cuts, version-bump PRs and dependency-ordered QA deployments."
+    ]
   },
   {
     title: "SDK Consultant",
-    company_name: "Microstrategy  📍 Mumbai",
+    company_name: "MicroStrategy · Mumbai, India",
     icon: mstr,
-    iconBg: "#383E56",
-    date: "March 2023 - current",
+    iconBg: "#ffffff",
+    date: "Mar 2023 – Mar 2024",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
+      "Designed and built custom visualizations for clients to support data-driven business decisions.",
+      "Contributed to product-integrated endpoints, delivering robust client solutions.",
+      "Worked in an Agile team, contributing to iterative releases and continuous improvement."
+    ]
   },
-  //   {
-  //     title: "Full stack Developer",
-  //     company_name: "Meta",
-  //     icon: meta,
-  //     iconBg: "#E6DEDD",
-  //     date: "Jan 2023 - Present",
-  //     points: [
-  //       "Developing and maintaining web applications using React.js and other related technologies.",
-  //       "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-  //       "Implementing responsive design and ensuring cross-browser compatibility.",
-  //       "Participating in code reviews and providing constructive feedback to other developers.",
-  //     ],
-  //   },
+  {
+    title: "Programmer Analyst",
+    company_name: "IDrive Software India Pvt. Ltd. · Bangalore, India",
+    icon: idrive,
+    iconBg: "#E6DEDD",
+    date: "Aug 2022 – Mar 2023",
+    points: [
+      "Migrated IDrive Cloud Backup products from Spring MVC to React and Spring Boot microservices.",
+      "Built authentication and authorization using JWT and Spring Security."
+    ]
+  },
+  {
+    title: "Project Engineer",
+    company_name: "C-DAC Mumbai · Mumbai, India",
+    icon: cdac,
+    iconBg: "#383E56",
+    date: "May 2021 – Aug 2022",
+    points: [
+      "Developed SMILE (System for Management of Credit Insurance & Leveraging Exports), a web application for ECGC of India.",
+      "Owned design, development, debugging, unit testing and bug fixing."
+    ]
+  }
 ];
 
-const testimonials = [
-  {
-    testimonial:
-      "I thought it was impossible to make a website as beautiful as our product, but Rick proved me wrong.",
-    name: "Sara Lee",
-    designation: "CFO",
-    company: "Acme Co",
-    image: "https://randomuser.me/api/portraits/women/4.jpg",
-  },
-  {
-    testimonial:
-      "I've never met a web developer who truly cares about their clients' success like Rick does.",
-    name: "Chris Brown",
-    designation: "COO",
-    company: "DEF Corp",
-    image: "https://randomuser.me/api/portraits/men/5.jpg",
-  },
-  {
-    testimonial:
-      "After Rick optimized our website, our traffic increased by 50%. We can't thank them enough!",
-    name: "Lisa Wang",
-    designation: "CTO",
-    company: "456 Enterprises",
-    image: "https://randomuser.me/api/portraits/women/6.jpg",
-  },
-];
+const testimonials = [];
 
 const projects = [
   {
-    name: "Car Rent",
-    description:
-      "Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "mongodb",
-        color: "green-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "pink-text-gradient",
-      },
-    ],
+    name: "Kafka Event Resiliency",
+    description: "Database-backed event park queue and dead-letter handling for an onboarding workflow, using leases, de-duplication, backoff retries and operational controls.",
+    tags: [{ name: "Java", color: "blue-text-gradient" }, { name: "Kafka", color: "green-text-gradient" }, { name: "Oracle", color: "pink-text-gradient" }],
     image: carrent,
-    source_code_link: "https://github.com/",
+    source_code_link: "https://github.com/vaibhav-jadhav0512"
   },
   {
-    name: "Job IT",
-    description:
-      "Web application that enables users to search for job openings, view estimated salary ranges for positions, and locate available jobs based on their current location.",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "restapi",
-        color: "green-text-gradient",
-      },
-      {
-        name: "scss",
-        color: "pink-text-gradient",
-      },
-    ],
+    name: "AI Incident Triage Agent",
+    description: "Evidence-backed incident analysis combining ticket history, service-desk records, Splunk logs, merged pull requests and SQL checks into an RCA comment.",
+    tags: [{ name: "LLM Agents", color: "blue-text-gradient" }, { name: "MCP", color: "green-text-gradient" }, { name: "Splunk", color: "pink-text-gradient" }],
     image: jobit,
-    source_code_link: "https://github.com/",
+    source_code_link: "https://github.com/vaibhav-jadhav0512"
   },
   {
-    name: "Trip Guide",
-    description:
-      "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
-    tags: [
-      {
-        name: "nextjs",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "supabase",
-        color: "green-text-gradient",
-      },
-      {
-        name: "css",
-        color: "pink-text-gradient",
-      },
-    ],
+    name: "Business Intelligence Dashboard",
+    description: "Full-stack dashboard with Spring Boot, React/Vite, Kubernetes, OAuth2/OIDC, Kerberos-authenticated Oracle connectivity and precomputed snapshot caching.",
+    tags: [{ name: "Spring Boot", color: "blue-text-gradient" }, { name: "React", color: "green-text-gradient" }, { name: "Kubernetes", color: "pink-text-gradient" }],
     image: tripguide,
-    source_code_link: "https://github.com/",
-  },
+    source_code_link: "https://github.com/vaibhav-jadhav0512"
+  }
 ];
 
 export { services, technologies, experiences, testimonials, projects };
